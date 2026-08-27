@@ -1,0 +1,17 @@
+{
+  "name": "pdf-report-generator",
+  "version": "1.0.0",
+  "description": "SQL aggregation -> HTML -> PDF report pipeline, served by link from an Express API.",
+  "main": "server.js",
+  "scripts": {
+    "seed": "node seed.js",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1",
+    "playwright": "^1.62.1"
+  }
+}
