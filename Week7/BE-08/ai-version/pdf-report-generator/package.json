@@ -1,0 +1,22 @@
+{
+  "name": "pdf-report-generator",
+  "version": "1.0.0",
+  "description": "Node.js backend service for generating daily PDF order reports from SQLite",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "init-db": "node scripts/init-db.js",
+    "seed": "node scripts/seed.js",
+    "setup": "npm run init-db && npm run seed",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.10.0",
+    "express": "^5.1.0",
+    "puppeteer": "^24.17.0"
+  }
+}
